@@ -1,3 +1,8 @@
 class Teacher{
-    system.out.println("Hi this is a teacher class");
+    String name;
+    int age;
+    public Teacher(String name, int age){
+        this.name = name;
+        this.age = age;
+    }
 }
